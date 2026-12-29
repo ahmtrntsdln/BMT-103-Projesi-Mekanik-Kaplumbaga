@@ -49,10 +49,10 @@ int main(void) {
 void ayristir (int *k1, int *k2, char *kmt) {  //
     char *virgul=strchr(kmt,',');   // Burada virgül bulunan ilk konumu bulur ve adresini pointera aktarır.
     if (virgul != NULL) {           // Virgül bulunmazsa strchr NULL dönderir => if bloğu atlanır.
-        *virgul='\0';               // komut1'i iki komuta böler. Tek satırı iki satıra böler.
+        *virgul='\0';               // Virgülün yerine string sonu koyarak metni sol ve sağ parçaya ayırır.
                                     // atoi : Sayısal karakterlerden oluşan string'i integer değere dönüştürür.
-        *k1=atoi(kmt);              // Ayrılan üst satırı k1'e atar.
-        *k2=atoi(virgul+1);    // Ayrılan alt satırı ise k2'ye atar. (+1 virgülden sonraki nesnenin adresidir yani alt satırın)
+        *k1=atoi(kmt);              // Ayrılan sol satırı sayıya çevirip k1'e atar.
+        *k2=atoi(virgul+1);    // Ayrılan sağ satırı sayıya çevirip  k2'ye atar. (+1 virgülden sonraki nesnenin adresidir yani sağ satırın)
     }
     else {
         *k1 = atoi(kmt);

@@ -1,3 +1,0 @@
-/home/ahmtrntsdln/CLionProjects/Kaplumbağa/cmake-build-debug/CMakeFiles/Kaplumbaa.dir
-/home/ahmtrntsdln/CLionProjects/Kaplumbağa/cmake-build-debug/CMakeFiles/edit_cache.dir
-/home/ahmtrntsdln/CLionProjects/Kaplumbağa/cmake-build-debug/CMakeFiles/rebuild_cache.dir

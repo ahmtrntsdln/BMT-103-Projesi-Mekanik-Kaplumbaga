@@ -1,8 +1,0 @@
-[
-{
-  "directory": "/home/ahmtrntsdln/CLionProjects/Kaplumbağa/cmake-build-debug",
-  "command": "/usr/bin/cc -g -fdiagnostics-color=always -o CMakeFiles/Kaplumbaa.dir/main.c.o -c /home/ahmtrntsdln/CLionProjects/Kaplumbağa/main.c",
-  "file": "/home/ahmtrntsdln/CLionProjects/Kaplumbağa/main.c",
-  "output": "/home/ahmtrntsdln/CLionProjects/Kaplumbağa/cmake-build-debug/CMakeFiles/Kaplumbaa.dir/main.c.o"
-}
-]
