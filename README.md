@@ -1,6 +1,6 @@
 # Kaplumbağa Hareket Programı
 
-BMT-103 Dönem Sonu Projesi:C ile yazılmış kaplumbağa grafikleri. Komutlar `kaynak.txt` dosyasından
+Programın kullanımı için gerekli kaynak.txt dosyası proje dosyası içerisinde bulunuyor. cizim.txt dosyası da yine proje dosyası içerisinde oluşturulacaktır. Proje raporunda başka kaynak.txt örnekleri de bulunmaktadır. C ile yazılmış kaplumbağa grafikleri. Komutlar `kaynak.txt` dosyasından
 okunur, 20x50'lik çizim ekrana ve `cizimdosyasi.txt` dosyasına yazılır.
 
 | Komut | Anlamı |
