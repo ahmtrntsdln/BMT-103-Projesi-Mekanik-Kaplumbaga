@@ -25,7 +25,7 @@ int main(void) {
         }
     char komut[20];               // Komutları saklayacağımız karakter dizimiz
     FILE *kaynak;                //Dosya akışını işaret eden bir pointer tanımlıyoruz
-    struct hayvan kamplumbaga = {0,0,1,0}; //Kitaptaki başlangıç değerleri
+    struct hayvan kaplumbaga = {0,0,1,0}; //Kitaptaki başlangıç değerleri
 
     kaynak = fopen("kaynak.txt","r"); // Tanımladığımız akış pointerının hangi dosyaya atanacağını, ve hangi modda akışa alınacağını söylüyoruz.
     if (kaynak == NULL) {                           // Dosya akışının başarılı olup olmadığını sorguluyoruz.
@@ -35,10 +35,10 @@ int main(void) {
 
     while (fscanf(kaynak,"%19s",komut)==1) {    // Kaynak dosyamızda dosyanın sonuna kadar her bir; boşluk, satır sonuna kadar bir eleman olarak okumamızı söylüyor.
         ayristir(&komut1,&komut2,komut);
-        gez(&kamplumbaga,oda,komut1,komut2); // Kaynak dosyamızda kamplumbağanın en son kaldığı yeri belirlemek istiyoruz.
+        gez(&kaplumbaga,oda,komut1,komut2); // Kaynak dosyamızda kaplumbağanın en son kaldığı yeri belirlemek istiyoruz.
     }
 
-    oda[kamplumbaga.satir][kamplumbaga.sutun]='*'; // Kamplumbaganın kaynak.txt dosyamızda kaldığı son yerdeki hücreyi * ile işaretlemek istiyoruz.
+    oda[kaplumbaga.satir][kaplumbaga.sutun]='*'; // Kaplumbaganın kaynak.txt dosyamızda kaldığı son yerdeki hücreyi * ile işaretlemek istiyoruz.
 
     yaz(oda);         //
 
