@@ -1,2 +1,12 @@
-# BMT-103-Projesi-Mekanik-Kaplumbaga
-BMT-103 Dönem sonu projesi, kaynak kodları ve dosyaları.
+# Kaplumbağa Hareket Programı
+
+C ile yazılmış kaplumbağa grafikleri. Komutlar `kaynak.txt` dosyasından
+okunur, 20x50'lik çizim ekrana ve `cizimdosyasi.txt` dosyasına yazılır.
+
+| Komut | Anlamı |
+|---|---|
+| 1 | Kalem çizer |
+| 2 | Kalem çizmez |
+| 3 / 4 | Yön: sağ / sol |
+| 5 / 6 | Yön: yukarı / aşağı |
+| 7,n | n adım ilerle |
